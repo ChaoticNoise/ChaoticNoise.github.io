@@ -518,5 +518,15 @@
     "time_display": "October 3, 2026, 12:00 PM",
     "image": "event_fliers/20261003_tacoma-honk.webp",
     "thumb": "thumbs/event_fliers/20261003_tacoma-honk.webp"
+  },
+  {
+    "title": "Equinox Open House & 20th Anniversary",
+    "url": "https://www.instagram.com/p/DgjKHrFR5Oc/",
+    "location": "Equinox Studios, Georgetown, Seattle, WA",
+    "map": "https://maps.app.goo.gl/n5EtLRvCudA1BZiF8?g_st=ic",
+    "start": "2026-12-12T15:00:00-08:00",
+    "time_display": "December 12, 2026, 3:00 PM",
+    "image": "event_fliers/20261212_Equinox_Very_Open_House_2026.jpg",
+    "thumb": "thumbs/event_fliers/20261212_Equinox_Very_Open_House_2026.webp"
   }
 ]

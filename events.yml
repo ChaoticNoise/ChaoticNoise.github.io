@@ -265,6 +265,12 @@
   map: https://maps.app.goo.gl/d3jrnMuv8WcicJQz7
   flier: 20251213_EquinoxOpenHouse.jpg
 
+- title: "Breakfast Club: New Year's Day"
+  date: 2026-01-01
+  time: 10:00 AM
+  location: Monkey Loft, Seattle, WA
+  map: https://maps.app.goo.gl/As4qEJ64C7HnXFiT6
+
 - title: "Big Brass Extravaganza feat: Filthy Femcorps, Chaotic Noise Marching Corps, This Much Brass, VamoLá, 8-Bit Brass Band"
   date: 2026-01-29
   time: 7:00 PM
@@ -401,6 +407,39 @@
   map: https://maps.app.goo.gl/eoHiotEfkTCACq3F7
   flier: 20260730_Nectar_Big_Brass_Extravaganza.jpg
 
+- title: Dead Baby Downhill
+  date: 2026-08-01
+  time: 6:15 PM
+  location: The Hook, Georgetown, Seattle, WA
+  map: https://maps.google.com/?q=6014%2012th%20Ave%20S%20Seattle%20WA
+
+- title: Duwamish River Festival
+  date: 2026-08-08
+  time: 3:30 PM
+  url: https://www.drcc.org/duwamish-river-festival
+  location: Duwamish River People's Park, South Park, Seattle, WA
+  map: https://maps.google.com/?q=8700%20Dallas%20Ave%20S%20Seattle%20WA
+
+- title: Filthy FemCorps 10th Anniversary Show
+  date: 2026-08-08
+  time: 6:15 PM
+  location: Capitol Hill, Seattle, WA
+  map: https://maps.google.com/?q=E%20Madison%20St%20%26%2010th%20Ave%20E%20Seattle%20WA
+
+- title: CHOMP! at Marymoor Park
+  date: 2026-08-15
+  time: 3:30 PM
+  url: https://chomplocal.org
+  location: Marymoor Park, Redmond, WA
+  map: https://maps.google.com/?q=Marymoor%20Park%20Redmond%20WA
+
+- title: Waterfront Block Party (Busking)
+  date: 2026-08-29
+  time: 6:00 PM
+  url: https://waterfrontparkseattle.org/blog/event/waterfront-block-party-2026/
+  location: Seattle Waterfront, Seattle, WA
+  map: https://maps.google.com/?q=1400%20Alaskan%20Way%20Seattle%20WA
+
 - title: UHeights Park Pop Up
   date: 2026-09-12
   time: 12:00 PM
@@ -425,6 +464,25 @@
   location: Tacoma, WA
   map: https://maps.app.goo.gl/uLPHCWerZYSPvMjC9
   flier: 20261003_tacoma-honk.webp
+
+- title: "SeaCompression 2026: Let's Get Messy"
+  date: 2026-10-17
+  time: 9:00 PM
+  url: https://www.seacompression.org
+  location: Seattle Design Center, Seattle, WA
+  map: https://maps.app.goo.gl/EhqEN3viVmZmPpZW8
+
+- title: Hilloween Kids' Costume Parade (2:15 & 3:15 PM)
+  date: 2026-10-31
+  time: 2:15 PM
+  location: AIDS Memorial Pathway Plaza, Capitol Hill, Seattle, WA
+  map: https://maps.google.com/?q=AIDS%20Memorial%20Pathway%20Seattle%20WA
+
+- title: Georgetown Halloween Parade
+  date: 2026-10-31
+  time: 8:00 PM
+  location: Hat 'n' Boots Park, Georgetown, Seattle, WA
+  map: https://maps.google.com/?q=Hat%20n%20Boots%20Park%20Seattle%20WA
 
 - title: Equinox Open House & 20th Anniversary
   date: 2026-12-12

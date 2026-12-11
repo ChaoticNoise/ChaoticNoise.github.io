@@ -112,6 +112,82 @@ body {
   border: 0;
 }
 
+.booking-page .back-link {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.booking-page .section-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px 18px;
+  margin: 24px 0 0;
+  padding: 10px 0;
+  border-top: 1px solid #ddd;
+  border-bottom: 1px solid #ddd;
+  font-size: 0.95rem;
+}
+
+.booking-page section { scroll-margin-top: 16px; }
+
+.booking-page .press-quote {
+  max-width: 34em;
+  margin: 16px auto 0;
+  font-style: italic;
+}
+
+.booking-page .press-quote p { margin: 0; }
+
+.booking-page .press-quote cite {
+  font-size: 0.9rem;
+  font-style: normal;
+}
+
+.booking-page iframe.subvert-slim {
+  display: block;
+  width: 100%;
+  max-width: 400px;
+  height: 56px;
+  margin-top: 10px;
+  border: 0;
+  border-radius: 3px;
+}
+
+.booking-page .press-kit {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px;
+}
+
+.booking-page .press-kit img {
+  display: block;
+  width: 260px;
+  max-width: 100%;
+  border-radius: 4px;
+  cursor: zoom-in;
+}
+
+.booking-page .press-kit ul {
+  margin: 0;
+  padding-left: 1.2em;
+}
+
+.booking-page .press-kit li { margin: 6px 0; }
+
+.booking-page .print-button {
+  font: inherit;
+  color: #fff;
+  background: #296bd6;
+  border: 0;
+  border-radius: 6px;
+  padding: 8px 14px;
+  cursor: pointer;
+}
+
+.booking-page .print-button:hover { background: #185cc9; }
+
 .booking-page .details dt {
   font-weight: 700;
   margin-top: 12px;
@@ -157,8 +233,21 @@ body {
 }
 
 /* Printing booking.html gives a clean one-sheet */
+/* Printing booking.html: two letter pages. Page 1 is the pitch and the
+   booking details; page 2 is tech, highlights, photos, links and contact. */
+@page { margin: 0.5in; }
+
 @media print {
   .booking-page { font-size: 10pt; line-height: 1.35; }
+  .booking-page .details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 24px;
+  }
+  .booking-page .details div { break-inside: avoid; }
+  .booking-page #tech { break-before: page; }
+  .booking-page #tech h2 { margin-top: 0; }
+  .booking-page .press-quote { margin-top: 8px; }
   .booking-page p { margin: 0 0 0.5em; }
   .booking-page .tagline { font-size: 11pt; }
   .booking-page h1 { font-size: 20pt; margin-bottom: 4px; }
@@ -166,7 +255,7 @@ body {
   .booking-page .details dt { margin-top: 5px; }
   .booking-page #contact p { margin: 0; }
   .booking-page .content { width: auto; max-width: none; padding: 0; }
-  .booking-page .booking-logo { width: 110px; margin: 0 auto 8px; }
+  .booking-page .booking-logo { width: 80px; margin: 0 auto 6px; }
   .booking-page h2 { margin: 1em 0 0.4em; font-size: 13pt; }
   .booking-page a { color: #111; text-decoration: none; }
   .booking-page .book-us { background: none; border: 1.5pt solid #111; }
@@ -174,5 +263,4 @@ body {
   .no-print, #lightbox-overlay { display: none !important; }
   .print-only { display: block; }
   .photo-grid { gap: 6px; }
-  .photo-grid a:nth-child(n+5) { display: none; }
 }

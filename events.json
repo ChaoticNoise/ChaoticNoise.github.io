@@ -320,6 +320,16 @@
     "thumb": "thumbs/event_fliers/20251213_EquinoxOpenHouse.webp"
   },
   {
+    "title": "Breakfast Club: New Year's Day",
+    "url": "https://chaoticnoise.com",
+    "location": "Monkey Loft, Seattle, WA",
+    "map": "https://maps.app.goo.gl/As4qEJ64C7HnXFiT6",
+    "start": "2026-01-01T10:00:00-08:00",
+    "time_display": "January 1, 2026, 10:00 AM",
+    "image": null,
+    "thumb": null
+  },
+  {
     "title": "Big Brass Extravaganza feat: Filthy Femcorps, Chaotic Noise Marching Corps, This Much Brass, VamoLá, 8-Bit Brass Band",
     "url": "https://facebook.com/events/s/big-brass-extravaganza-ft-filt/1913034029598386/",
     "location": "Nectar Lounge",
@@ -490,6 +500,56 @@
     "thumb": "thumbs/event_fliers/20260730_Nectar_Big_Brass_Extravaganza.webp"
   },
   {
+    "title": "Dead Baby Downhill",
+    "url": "https://chaoticnoise.com",
+    "location": "The Hook, Georgetown, Seattle, WA",
+    "map": "https://maps.google.com/?q=6014%2012th%20Ave%20S%20Seattle%20WA",
+    "start": "2026-08-01T18:15:00-07:00",
+    "time_display": "August 1, 2026, 6:15 PM",
+    "image": null,
+    "thumb": null
+  },
+  {
+    "title": "Duwamish River Festival",
+    "url": "https://www.drcc.org/duwamish-river-festival",
+    "location": "Duwamish River People's Park, South Park, Seattle, WA",
+    "map": "https://maps.google.com/?q=8700%20Dallas%20Ave%20S%20Seattle%20WA",
+    "start": "2026-08-08T15:30:00-07:00",
+    "time_display": "August 8, 2026, 3:30 PM",
+    "image": null,
+    "thumb": null
+  },
+  {
+    "title": "Filthy FemCorps 10th Anniversary Show",
+    "url": "https://chaoticnoise.com",
+    "location": "Capitol Hill, Seattle, WA",
+    "map": "https://maps.google.com/?q=E%20Madison%20St%20%26%2010th%20Ave%20E%20Seattle%20WA",
+    "start": "2026-08-08T18:15:00-07:00",
+    "time_display": "August 8, 2026, 6:15 PM",
+    "image": null,
+    "thumb": null
+  },
+  {
+    "title": "CHOMP! at Marymoor Park",
+    "url": "https://chomplocal.org",
+    "location": "Marymoor Park, Redmond, WA",
+    "map": "https://maps.google.com/?q=Marymoor%20Park%20Redmond%20WA",
+    "start": "2026-08-15T15:30:00-07:00",
+    "time_display": "August 15, 2026, 3:30 PM",
+    "image": null,
+    "thumb": null
+  },
+  {
+    "title": "Waterfront Block Party (Busking)",
+    "url": "https://waterfrontparkseattle.org/blog/event/waterfront-block-party-2026/",
+    "location": "Seattle Waterfront, Seattle, WA",
+    "map": "https://maps.google.com/?q=1400%20Alaskan%20Way%20Seattle%20WA",
+    "start": "2026-08-29T18:00:00-07:00",
+    "time_display": "August 29, 2026, 6:00 PM",
+    "image": null,
+    "thumb": null
+  },
+  {
     "title": "UHeights Park Pop Up",
     "url": "https://www.uheightscenter.org/sppu",
     "location": "UHeights Plaza",
@@ -518,6 +578,36 @@
     "time_display": "October 3, 2026, 12:00 PM",
     "image": "event_fliers/20261003_tacoma-honk.webp",
     "thumb": "thumbs/event_fliers/20261003_tacoma-honk.webp"
+  },
+  {
+    "title": "SeaCompression 2026: Let's Get Messy",
+    "url": "https://www.seacompression.org",
+    "location": "Seattle Design Center, Seattle, WA",
+    "map": "https://maps.app.goo.gl/EhqEN3viVmZmPpZW8",
+    "start": "2026-10-17T21:00:00-07:00",
+    "time_display": "October 17, 2026, 9:00 PM",
+    "image": null,
+    "thumb": null
+  },
+  {
+    "title": "Hilloween Kids' Costume Parade (2:15 & 3:15 PM)",
+    "url": "https://chaoticnoise.com",
+    "location": "AIDS Memorial Pathway Plaza, Capitol Hill, Seattle, WA",
+    "map": "https://maps.google.com/?q=AIDS%20Memorial%20Pathway%20Seattle%20WA",
+    "start": "2026-10-31T14:15:00-07:00",
+    "time_display": "October 31, 2026, 2:15 PM",
+    "image": null,
+    "thumb": null
+  },
+  {
+    "title": "Georgetown Halloween Parade",
+    "url": "https://chaoticnoise.com",
+    "location": "Hat 'n' Boots Park, Georgetown, Seattle, WA",
+    "map": "https://maps.google.com/?q=Hat%20n%20Boots%20Park%20Seattle%20WA",
+    "start": "2026-10-31T20:00:00-07:00",
+    "time_display": "October 31, 2026, 8:00 PM",
+    "image": null,
+    "thumb": null
   },
   {
     "title": "Equinox Open House & 20th Anniversary",

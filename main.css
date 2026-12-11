@@ -1,4 +1,4 @@
-/* Styles for booking.html, links.html and 404.html (the homepage uses site.css) */
+/* Styles for booking.html (the homepage, links.html and 404.html use site.css) */
 
 /* General Page Style */
 body {
@@ -6,39 +6,6 @@ body {
     color: #e6f7ff;
     background-color: #000;
     overflow-x: hidden;}
-
-
-/* Logo (404 page) */
-.logo-image {
-    width: 200px;
-    margin: 20px 0;}
-
-
-/* Section Styles */
-.section {
-    position: relative;
-    padding: 60px 0;
-    background-size: cover;
-    background-position: center;
-    overflow: hidden;}
-
-.section .overlay {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background: rgba(0, 0, 0, 0.6);
-    z-index: 1;
-    padding-top: 80px;}
-
-.section .content {
-  position: relative;
-  z-index: 2;
-  width: 80%;
-  max-width: 1200px;
-  margin: 0 auto;
-}
 
 
 /* Lightbox (click a flier or photo to see it full size) */
@@ -60,74 +27,6 @@ body {
   max-height: 90vh;
   box-shadow: 0 0 20px black;
   cursor: zoom-out;
-}
-
-
-/* Links page (links.html) */
-.links .overlay {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100vw;
-  height: 100%;
-  background-color: rgba(0, 0, 0, 0.4);
-  z-index: 0;
-}
-
-.links .content {
-  position: relative;
-  z-index: 1;
-  width: 80%;
-  max-width: 1200px;
-  margin: 0 auto;
-  text-align: center;
-}
-
-.link-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); /* same as shop-grid */
-  gap: 6px;
-  justify-items: center;
-  width: 100%;
-  max-width: 100%;
-  box-sizing: border-box;
-  margin-top: 30px;
-}
-
-@media (max-width: 600px) {
-  .link-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-}
-
-.link-tile {
-  background-color: white;
-  color: black;
-  font-size: 1.2rem;
-  font-weight: bold;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  text-decoration: none;
-  box-shadow: none;
-  border: none;
-  height: 60px;
-  line-height: 1;
-  padding: 0;
-  margin: 0;
-  max-width: 200px;
-  width: 100%;
-  transition: background-color 0.2s, color 0.2s;
-  word-wrap: break-word;
-  word-break: break-word;
-  white-space: normal;
-  hyphens: auto;
-}
-
-.link-tile:hover {
-  background-color: rgb(245, 245, 245);
-  color: #296bd6;
 }
 
 

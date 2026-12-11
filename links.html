@@ -19,49 +19,49 @@
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
 
-  <!-- Bootstrap CSS from CDN -->
-  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
-
-  <link rel="stylesheet" href="main.css">
+  <link rel="preload" href="fonts/bebas-neue.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="site.css">
 </head>
 
 <body>
 
-<!-- Links Section -->
-<section id="links" class="section links" style="min-height: 100vh; position: relative;">
-  <div class="overlay" style="
-    position: absolute;
-    top: 0; left: 0;
-    width: 100vw;
-    height: 100vh;
-    background-image: url('/images/chaoticandbussy_IMG_8749.jpg');
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    z-index: 0;
-  "></div>
+<main class="section bg-links links-hero">
+  <div class="content">
+    <a href="/"><img src="images/chaotic_logo.png" alt="Chaotic Noise home" class="hero-logo" width="190" height="190"></a>
+    <h1>Chaotic Noise Marching Corps</h1>
+    <p class="hero-tagline">Seattle's renegade brass band</p>
 
-  <div class="content text-center" style="position: relative; z-index: 1;">
-    <h1>Chaotic Noise Marching Corps Links Page</h1>
-
-    <div class="link-grid">
-      <a class="link-tile" href="http://paypal.me/chaoticnoise" target="_blank" rel="noopener" title="Chaotic PayPal">PayPal</a>
-      <a class="link-tile" href="mailto:band@chaoticnoise.com?subject=I want to book or hire Chaotic Noise for my event&body=Hi Chaotic Noise,%0D%0A%0D%0AI’m interested in having you play at my event. Here are some details:%0D%0A%0D%0A[Event Name]%0D%0A[Date/Time]%0D%0A[Location]%0D%0A%0D%0AThanks!" title="Booking Email">Booking</a>
-      <a class="link-tile" href="https://chaoticnoise.com/" target="_blank" rel="noopener" title="Chaotic Noise Site">Chaotic Noise Site</a>
-      <a class="link-tile" href="https://www.instagram.com/chaoticnoisemarchingcorps/" target="_blank" rel="noopener" title="Instagram">Instagram</a>
-      <a class="link-tile" href="https://www.youtube.com/watch?v=PtqQTrtEqRA&list=PLani7PlzCG9SGMSGa8CWF277DCYzanS0u" target="_blank" rel="noopener" title="YouTube Playlist">YouTube</a>
-      <a class="link-tile" href="https://www.facebook.com/ChaoticNoiseMarchingCorps/" target="_blank" rel="noopener" title="Facebook">Facebook</a>
-      <a class="link-tile" href="https://chaotic-noise-marching-corps.creator-spring.com/" target="_blank" rel="noopener" title="Merch Shop">Shop</a>
-    </div>
+    <nav class="link-list" aria-label="Chaotic Noise links">
+      <a class="btn btn-primary" href="mailto:band@chaoticnoise.com?subject=I want to book or hire Chaotic Noise for my event&body=Hi Chaotic Noise,%0D%0A%0D%0AI’m interested in having you play at my event. Here are some details:%0D%0A%0D%0A[Event Name]%0D%0A[Date/Time]%0D%0A[Location]%0D%0A%0D%0AThanks!">Book us</a>
+      <a class="btn btn-ghost" href="/">Website</a>
+      <a class="btn btn-ghost" href="https://www.instagram.com/chaoticnoisemarchingcorps/" target="_blank" rel="noopener">Instagram</a>
+      <a class="btn btn-ghost" href="https://www.youtube.com/watch?v=PtqQTrtEqRA&amp;list=PLani7PlzCG9SGMSGa8CWF277DCYzanS0u" target="_blank" rel="noopener">YouTube</a>
+      <a class="btn btn-ghost" href="https://www.facebook.com/ChaoticNoiseMarchingCorps/" target="_blank" rel="noopener">Facebook</a>
+      <a class="btn btn-ghost" href="https://chaoticnoise.bandcamp.com/" target="_blank" rel="noopener">Bandcamp</a>
+      <a class="btn btn-ghost" href="https://www.subvert.fm/chaoticnoise" target="_blank" rel="noopener">Subvert</a>
+      <a class="btn btn-ghost" href="https://musicbrainz.org/artist/d6eadc34-61a8-4d67-b607-56cbe176f109" target="_blank" rel="noopener">MusicBrainz</a>
+      <a class="btn btn-ghost" href="https://chaotic-noise-marching-corps.creator-spring.com/" target="_blank" rel="noopener">Merch shop</a>
+      <a class="btn btn-ghost" href="http://paypal.me/chaoticnoise" target="_blank" rel="noopener">PayPal (tips &amp; donations)</a>
+    </nav>
   </div>
-</section>
+</main>
 
-<!-- Copyright (outside background) -->
-<br><br>
-<div style="text-align: center;">
-  © <span id="current-year"></span> Chaotic Noise Marching Corps
-</div>
-<br><br>
+<footer class="footer">
+  <img src="images/chaotic_logo.png" alt="" class="footer-logo" width="90" height="90" loading="lazy">
+  <nav class="socials" aria-label="Chaotic Noise elsewhere">
+    <a href="https://www.instagram.com/chaoticnoisemarchingcorps/" target="_blank" rel="noopener" title="Instagram" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></a>
+    <a href="https://www.youtube.com/watch?v=PtqQTrtEqRA&list=PLani7PlzCG9SGMSGa8CWF277DCYzanS0u" target="_blank" rel="noopener" title="YouTube" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
+    <a href="https://www.facebook.com/ChaoticNoiseMarchingCorps/" target="_blank" rel="noopener" title="Facebook" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg></a>
+    <a href="https://chaoticnoise.bandcamp.com" target="_blank" rel="noopener" title="Bandcamp" aria-label="Bandcamp"><svg viewBox="0 0 24 24"><path d="M0 18.75l7.437-13.5H24l-7.438 13.5H0z"/></svg></a>
+    <a href="https://www.subvert.fm/chaoticnoise" target="_blank" rel="noopener" title="Subvert" aria-label="Subvert"><svg viewBox="0 0 20 20"><path d="M4.2 1.9C5.3 1.3 6.7 1.1 8.2 1.3C9.6 1.5 11.1 2 12.4 2.8C12.6 2.9 12.6 3 12.5 3.2C12.5 3.3 12.3 3.3 12.2 3.3C10.9 2.5 9.5 2 8.1 1.8C6.7 1.6 5.4 1.9 4.4 2.4C4.3 2.4 4.2 2.4 4.1 2.2C4 2.1 4.1 2 4.2 1.9ZM16.1 7.9C16.2 7.9 16.4 7.9 16.4 8.1C16.9 9.9 17.1 12.1 16.8 14C16.5 15.9 15.7 17.5 14.7 18.5C13.7 19.5 12.3 20.1 10.8 19.9C9.4 19.7 7.9 18.8 6.7 17.6C6.6 17.5 6.6 17.3 6.7 17.2C6.8 17.1 7 17.1 7.1 17.2C8.2 18.4 9.6 19.2 10.9 19.3C12.2 19.5 13.5 19 14.3 18.1L14.3 18.1L14.4 18.1C15.3 17.2 16 15.7 16.3 13.9C16.6 12.1 16.4 10 15.9 8.2C15.9 8.1 15.9 7.9 16.1 7.9ZM17.2 8.2C17.4 8.1 17.5 8.2 17.6 8.3C18.4 9.9 18.9 11.7 18.8 13.2C18.7 14.8 18.1 16.2 17.1 17.1C16.2 18.2 14.6 18.8 12.8 18.8C11.1 18.8 9.2 18.2 7.6 17.2C7.4 17.1 7.4 16.9 7.5 16.8C7.5 16.7 7.7 16.7 7.8 16.7C9.4 17.7 11.2 18.2 12.8 18.2C14.5 18.2 15.9 17.7 16.8 16.8L16.8 16.8L16.8 16.8C17.6 16 18.2 14.7 18.2 13.2C18.3 11.7 17.9 10 17.1 8.6C17.1 8.4 17.1 8.3 17.2 8.2ZM17.1 2.9C17.2 3 17.2 3.1 17.1 3.2L16.5 3.9C16.4 4 16.2 4 16.1 3.9C16 3.8 16 3.6 16.1 3.5L16.8 2.9C16.9 2.8 17 2.8 17.1 2.9ZM13.2 6.8C13.3 6.9 13.3 7.1 13.2 7.2L7.2 13.2C7.1 13.3 6.9 13.3 6.8 13.2C6.7 13.1 6.7 12.9 6.8 12.8L12.8 6.8C12.9 6.7 13.1 6.7 13.2 6.8ZM3.9 16.1C4 16.2 4 16.4 3.9 16.5L3.2 17.1C3.1 17.2 3 17.2 2.9 17.1C2.7 17 2.7 16.9 2.9 16.8L3.5 16.1C3.6 16 3.8 16 3.9 16.1ZM4.7 16.8C4.9 16.8 5 16.9 5 17.1C5 17.7 5.1 18.1 5.3 18.3C5.5 18.5 5.8 18.5 6.3 18.2C6.5 18.2 6.6 18.2 6.7 18.4C6.8 18.5 6.7 18.7 6.6 18.7C6 19.1 5.4 19.1 5 18.7C4.6 18.4 4.4 17.8 4.5 17C4.5 16.9 4.6 16.8 4.7 16.8ZM9.9 7.1C10 7.2 9.9 7.3 9.8 7.4C7.1 8.8 4.3 10.7 3 12.1L3 12.1L3 12.1C2.5 12.5 2.1 13 1.9 13.4C1.6 13.8 1.5 14.1 1.5 14.4C1.6 14.6 1.7 14.7 1.9 14.8C2.1 14.9 2.5 15 2.9 15C3.1 15 3.2 15.1 3.2 15.3C3.2 15.4 3.1 15.5 3 15.5C2.4 15.6 2 15.5 1.6 15.3C1.3 15.1 1 14.8 1 14.4C1 14 1.2 13.5 1.4 13.1C1.7 12.7 2.1 12.2 2.6 11.7C4 10.3 6.8 8.3 9.5 6.9C9.7 6.9 9.8 6.9 9.9 7.1ZM18.5 5.1C18.6 5 18.8 5 18.9 5.2C19.1 5.6 19 6.1 18.7 6.6C18.4 7.2 18 7.7 17.4 8.3C16.5 9.3 14.9 10.4 13.2 11.5C11.5 12.6 9.5 13.6 7.9 14.3C7.7 14.3 7.6 14.2 7.5 14.1C7.5 14 7.5 13.8 7.7 13.7C9.3 13.1 11.2 12.1 12.9 11.1C14.6 10 16.1 8.8 17 7.9L17 7.9L17 7.9C17.6 7.4 18 6.8 18.2 6.4C18.5 5.9 18.5 5.6 18.4 5.4C18.3 5.3 18.4 5.1 18.5 5.1ZM9.1 .7C7.8 .5 6.5 1 5.6 1.9L5.6 1.9L5.6 1.9C4.7 2.8 4 4.3 3.7 6.1C3.4 7.9 3.6 10 4.1 11.8C4.1 11.9 4.1 12.1 3.9 12.1C3.8 12.1 3.6 12.1 3.6 11.9C3.1 10.1 2.9 7.9 3.2 6C3.5 4.1 4.3 2.5 5.3 1.5C6.3 .5 7.7-.1 9.2 .1C10.6 .3 12.1 1.2 13.3 2.4C13.4 2.5 13.4 2.7 13.3 2.8C13.2 2.9 13 2.9 12.9 2.8C11.8 1.6 10.4 .8 9.1 .7ZM3.9 16.1C4 16.2 4 16.3 3.9 16.5L3.9 16.5C3.8 16.6 3.6 16.6 3.5 16.5C3.4 16.4 3.4 16.2 3.5 16.1L3.5 16.1C3.6 16 3.8 16 3.9 16.1ZM15 1.3C15.4 1.6 15.6 2.2 15.5 3C15.5 3.1 15.4 3.2 15.3 3.2C15.1 3.2 15 3.1 15 2.9C15 2.3 14.9 1.9 14.7 1.7C14.5 1.5 14.2 1.5 13.7 1.7C13.5 1.8 13.4 1.8 13.3 1.6C13.2 1.5 13.3 1.3 13.4 1.3C14 .9 14.6 .9 15 1.3ZM18.2 4.6C18.5 4.7 18.7 4.9 18.9 5.2C18.9 5.3 18.9 5.5 18.8 5.5C18.6 5.6 18.5 5.6 18.4 5.4C18.3 5.3 18.2 5.2 18 5.1C17.7 5 17.4 5 17.1 5C16.9 5 16.8 4.9 16.8 4.7C16.8 4.6 16.9 4.5 17 4.5C17.5 4.5 17.8 4.5 18.2 4.6ZM12.5 5.9C12.5 6 12.5 6.2 12.3 6.3C11.5 6.6 10.7 7 9.8 7.4C9.6 7.5 9.5 7.4 9.4 7.3C9.3 7.2 9.4 7 9.5 6.9C10.4 6.5 11.3 6.1 12.1 5.7C12.2 5.7 12.4 5.8 12.5 5.9ZM12.1 .7C11.5 .5 10.7 .5 10 .9C9.9 .9 9.7 .9 9.6 .8C9.6 .6 9.6 .5 9.7 .4C10.6-.1 11.5-.1 12.4 .2C13.2 .6 13.9 1.3 14.3 2.3C14.4 2.4 14.3 2.6 14.2 2.7C14.1 2.7 13.9 2.7 13.8 2.5C13.4 1.6 12.8 1 12.1 .7ZM4.6 2C4.6 2.1 4.6 2.3 4.4 2.4C4 2.6 3.6 2.9 3.2 3.2L3.2 3.2L3.2 3.2C2.3 4.1 1.8 5.5 1.8 7.2C1.8 8.8 2.3 10.6 3.3 12.2C3.3 12.3 3.3 12.5 3.2 12.5C3 12.6 2.9 12.6 2.8 12.4C1.8 10.8 1.2 8.9 1.2 7.2C1.2 5.4 1.8 3.8 2.9 2.9C3.2 2.5 3.7 2.1 4.2 1.9C4.3 1.8 4.5 1.9 4.6 2ZM5.7 17.2C5.9 17.1 6 17.2 6.1 17.3C6.5 18.3 7.1 18.9 7.8 19.2C8.5 19.5 9.2 19.5 10 19.1C10.1 19.1 10.3 19.1 10.4 19.2C10.4 19.4 10.4 19.5 10.3 19.6C9.4 20.1 8.4 20.1 7.6 19.7C6.8 19.3 6.1 18.6 5.6 17.6C5.5 17.4 5.6 17.3 5.7 17.2ZM10.1 .5C10.2 .6 10.1 .8 10 .9C9.6 1.1 9.1 1.4 8.7 1.8L8.7 1.8L8.7 1.8C7.8 2.7 6.9 4.2 6.2 6.1C5.6 7.9 5.2 10 5.2 11.8C5.2 12 5 12.1 4.9 12.1C4.7 12.1 4.6 12 4.6 11.8C4.7 10 5.1 7.8 5.7 5.9C6.4 4 7.4 2.4 8.4 1.4C8.8 1 9.3 .6 9.7 .4C9.9 .3 10 .4 10.1 .5ZM14.1 7.5C14.2 7.6 14.3 7.7 14.3 7.9C13.6 9.5 12.6 11.5 11.5 13.2C10.4 14.9 9.3 16.5 8.3 17.4C7.7 18 7.1 18.5 6.6 18.7C6.5 18.8 6.3 18.7 6.2 18.6C6.2 18.5 6.2 18.3 6.3 18.2C6.8 18 7.4 17.6 7.9 17L7.9 17L7.9 17C8.8 16.1 10 14.6 11.1 12.9C12.1 11.2 13.1 9.3 13.7 7.7C13.8 7.5 14 7.5 14.1 7.5ZM17.2 6.7C17.3 6.6 17.5 6.6 17.6 6.7C18.8 7.9 19.7 9.4 19.9 10.8C20.1 12.3 19.5 13.7 18.5 14.7C17.5 15.7 15.9 16.5 14 16.8C12.1 17.1 9.9 16.9 8.1 16.4C7.9 16.4 7.9 16.2 7.9 16.1C7.9 15.9 8.1 15.9 8.2 15.9C10 16.4 12.1 16.6 13.9 16.3C15.7 16 17.2 15.2 18.1 14.4L18.1 14.3L18.1 14.3C19 13.5 19.5 12.2 19.4 10.9C19.2 9.6 18.4 8.2 17.2 7.1C17.1 7 17.1 6.8 17.2 6.7ZM11.8 4.1C10 3.6 7.9 3.4 6.1 3.7C4.3 4 2.8 4.7 1.9 5.6L1.9 5.7L1.9 5.7C1 6.5 .5 7.8 .6 9.1C.8 10.4 1.6 11.8 2.8 12.9C2.9 13 2.9 13.2 2.8 13.3C2.7 13.4 2.5 13.4 2.4 13.3C1.2 12.1 .3 10.6 .1 9.2C-.1 7.7 .5 6.3 1.5 5.3C2.5 4.3 4.1 3.5 6 3.2C7.9 2.9 10.1 3.1 11.9 3.6C12.1 3.6 12.1 3.8 12.1 3.9C12.1 4.1 11.9 4.1 11.8 4.1ZM16.8 7.5C17 7.4 17.1 7.4 17.2 7.6C17.3 7.8 17.5 8.1 17.6 8.3C17.7 8.4 17.6 8.6 17.5 8.7C17.4 8.7 17.2 8.7 17.1 8.6C17 8.3 16.9 8.1 16.7 7.8C16.7 7.7 16.7 7.5 16.8 7.5ZM7.2 12.8C7.3 12.9 7.3 13.1 7.2 13.2L7.2 13.2C7.1 13.3 6.9 13.3 6.8 13.2C6.7 13.1 6.7 12.9 6.8 12.8L6.8 12.8C6.9 12.7 7.1 12.7 7.2 12.8ZM14 2.2C14.1 2.1 14.3 2.2 14.3 2.3L14.4 2.4C14.5 2.6 14.4 2.7 14.3 2.8C14.1 2.9 14 2.8 13.9 2.7L13.8 2.5C13.8 2.4 13.8 2.2 14 2.2ZM13.8 1.4C13.8 1.5 13.8 1.7 13.6 1.8C13.2 2 12.6 2.4 12.1 3L12.1 3L12.1 3C11.1 3.9 10 5.4 8.9 7.1C7.9 8.8 6.9 10.7 6.3 12.3C6.2 12.5 6 12.5 5.9 12.5C5.8 12.4 5.7 12.3 5.7 12.1C6.4 10.5 7.4 8.5 8.5 6.8C9.6 5.1 10.7 3.5 11.7 2.6C12.3 2 12.9 1.5 13.4 1.3C13.5 1.2 13.7 1.3 13.8 1.4ZM17.2 5.7C17.3 5.6 17.4 5.5 17.6 5.6C18.5 6.1 19.3 6.7 19.7 7.5C19.8 7.6 19.7 7.8 19.6 7.9C19.4 7.9 19.3 7.9 19.2 7.7C18.9 7.1 18.2 6.5 17.3 6.1C17.2 6 17.1 5.9 17.2 5.7ZM12.1 4.9C12.1 5 12 5.2 11.8 5.2C10 5.2 7.9 5.6 6.1 6.2C4.2 6.9 2.7 7.8 1.8 8.7L1.8 8.8L1.8 8.8C.9 9.7 .4 10.7 .6 11.6C.7 12.5 1.5 13.4 2.7 13.9C2.8 14 2.9 14.1 2.8 14.3C2.7 14.4 2.6 14.5 2.4 14.4C1.2 13.8 .2 12.8 0 11.7C-.2 10.6 .4 9.3 1.4 8.4C2.4 7.4 4 6.4 5.9 5.7C7.8 5.1 10 4.7 11.8 4.6C12 4.6 12.1 4.7 12.1 4.9ZM19.3 7.4C19.5 7.3 19.6 7.4 19.7 7.5C20.4 8.8 19.8 10.4 18.6 11.6C17.6 12.6 16 13.6 14.1 14.3C12.2 14.9 10 15.3 8.2 15.4C8 15.4 7.9 15.3 7.9 15.1C7.9 15 8 14.8 8.2 14.8C10 14.8 12.1 14.4 13.9 13.8C15.8 13.1 17.3 12.2 18.2 11.2L18.2 11.2L18.2 11.2C19.4 10.1 19.8 8.8 19.2 7.7C19.1 7.6 19.2 7.4 19.3 7.4ZM15.1 7.9C15.3 7.9 15.4 8 15.4 8.2C15.3 10 14.9 12.2 14.3 14.1C13.6 16 12.6 17.6 11.6 18.6C11.2 19 10.7 19.4 10.3 19.6C10.1 19.7 10 19.6 9.9 19.5C9.8 19.4 9.9 19.2 10 19.1C10.4 18.9 10.9 18.6 11.2 18.2L11.2 18.2L11.2 18.2C12.2 17.3 13.1 15.8 13.8 13.9C14.4 12.1 14.8 10 14.8 8.2C14.8 8 15 7.9 15.1 7.9Z"/></svg></a>
+    <a href="https://chaotic-noise-marching-corps.creator-spring.com/" target="_blank" rel="noopener" title="Merch shop" aria-label="Merch shop"><svg viewBox="0 0 24 24"><path d="M6 7V6a6 6 0 0 1 12 0v1h3v15H3V7h3zm2 0h8V6a4 4 0 0 0-8 0v1zm-3 2v11h14V9h-2v2h-2V9H9v2H7V9H5z"/></svg></a>
+    <a href="http://paypal.me/chaoticnoise" target="_blank" rel="noopener" title="PayPal (tips &amp; donations)" aria-label="PayPal"><svg viewBox="0 0 24 24"><path d="M15.607 4.653H8.941L6.645 19.251H1.82L4.862 0h7.995c3.754 0 6.375 2.294 6.473 5.513-.648-.478-2.105-.86-3.722-.86m6.57 5.546c0 3.41-3.01 6.853-6.958 6.853h-2.493L11.595 24H6.74l1.845-11.538h3.592c4.208 0 7.346-3.634 7.153-6.949a5.24 5.24 0 0 1 2.848 4.686M9.653 5.546h6.408c.907 0 1.942.222 2.363.541-.195 2.741-2.655 5.483-6.441 5.483H8.714Z"/></svg></a>
+    <a href="mailto:band@chaoticnoise.com" title="Email" aria-label="Email"><svg viewBox="0 0 24 24"><path d="M2 4h20v16H2V4zm2 2v.5l8 5.5 8-5.5V6H4zm16 2.9-8 5.5-8-5.5V18h16V8.9z"/></svg></a>
+    <a href="/feed.xml" target="_blank" rel="noopener" title="RSS feed of shows" aria-label="RSS feed"><svg viewBox="0 0 24 24"><path d="M19.199 24C19.199 13.467 10.533 4.8 0 4.8V0c13.165 0 24 10.835 24 24h-4.801zM3.291 17.415c1.814 0 3.293 1.479 3.293 3.295 0 1.813-1.485 3.29-3.301 3.29C1.47 24 0 22.526 0 20.71s1.475-3.294 3.291-3.295zM15.909 24h-4.665c0-6.169-5.075-11.245-11.244-11.245V8.09c8.727 0 15.909 7.184 15.909 15.91z"/></svg></a>
+  </nav>
+  <p><a href="mailto:band@chaoticnoise.com">band@chaoticnoise.com</a> · <a href="booking.html">Booking info</a> · <a href="/">chaoticnoise.com</a></p>
+  <p class="copyright">© <span id="current-year"></span> Chaotic Noise Marching Corps</p>
+</footer>
 
 <script>
   document.getElementById("current-year").textContent = new Date().getFullYear();

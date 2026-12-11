@@ -7,35 +7,25 @@
   <title>Page Not Found – Chaotic Noise Marching Corps</title>
   <meta name="robots" content="noindex">
   <link rel="icon" type="image/png" href="/images/chaotic_logo_favicon.png">
-  <link rel="stylesheet" href="/main.css">
-  <style>
-    .not-found {
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      padding: 20px;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    }
-    .not-found a { color: #296bd6; }
-    .not-found a:hover { color: #185cc9; }
-    .not-found nav a { margin: 0 10px; font-size: 1.1rem; }
-  </style>
+  <link rel="preload" href="/fonts/bebas-neue.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/site.css">
 </head>
 
 <body>
-  <main class="not-found">
-    <a href="/"><img src="/images/chaotic_logo.png" alt="Chaotic Noise Logo" class="logo-image"></a>
+
+<main class="section bg-live links-hero">
+  <div class="content">
+    <a href="/"><img src="/images/chaotic_logo.png" alt="Chaotic Noise home" class="hero-logo" width="190" height="190"></a>
     <h1>Lost in the chaos</h1>
-    <p>We couldn't find that page. It may have moved, or the link has a typo.</p>
-    <nav>
-      <a href="/">Home</a>
-      <a href="/#events">Events</a>
-      <a href="/booking.html">Booking</a>
-      <a href="/links.html">Links</a>
-    </nav>
-  </main>
+    <p class="hero-tagline">We couldn't find that page. It may have moved, or the link has a typo.</p>
+    <div class="buttons">
+      <a class="btn btn-primary" href="/">Home</a>
+      <a class="btn btn-ghost" href="/#events">Events</a>
+      <a class="btn btn-ghost" href="/booking.html">Booking</a>
+      <a class="btn btn-ghost" href="/links.html">Links</a>
+    </div>
+  </div>
+</main>
+
 </body>
 </html>

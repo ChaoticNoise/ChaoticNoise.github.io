@@ -208,6 +208,10 @@ def build_feed(events, now):
             desc += f'. <a href="{escape(e["map"])}">Map</a>'
         if e["flier"]:
             desc += f'<br><img src="{escape(absolute(e["flier"]))}" alt="Event flier">'
+        else:
+            # No flier: show the band logo, so feed readers don't borrow a
+            # preview image from whatever page the event links to.
+            desc += f'<br><img src="{SITE}/images/chaotic_logo.png" alt="Chaotic Noise Marching Corps logo">'
         out.append(f"""
     <item>
       <title>{escape(e['title'])} - {e['start']:%Y/%m/%d}</title>
